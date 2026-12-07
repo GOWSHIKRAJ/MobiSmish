@@ -4,12 +4,12 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import com.mobismish.data.database.dao.SmsMessageDao
 import com.mobismish.data.database.entity.SmsMessageEntity
-import com.mobismish.data.repository.SmsMessageRepository
 
 @Database(entities = [SmsMessageEntity::class], version = 1, exportSchema = false)
 abstract class AppDatabase : RoomDatabase() {
-    abstract fun smsMessageRepository(): SmsMessageRepository
+    abstract fun smsMessageDao(): SmsMessageDao
 
     companion object {
         @Volatile

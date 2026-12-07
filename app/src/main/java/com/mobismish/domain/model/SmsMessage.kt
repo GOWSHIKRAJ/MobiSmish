@@ -6,7 +6,7 @@ data class SmsMessage(
     val content: String,
     val timestamp: Long,
     val dateReceived: Long,
-    var classification: String, // "safe" or "suspicious"
+    var classification: String,
     val riskScore: Float,
     val detectionReason: String,
     var isRestored: Boolean,

@@ -4,9 +4,13 @@ import android.app.Application
 import com.mobismish.data.database.AppDatabase
 
 class MobiSmishApplication : Application() {
+    companion object {
+        lateinit var database: AppDatabase
+            private set
+    }
+
     override fun onCreate() {
         super.onCreate()
-        // Initialize Room database
-        AppDatabase = AppDatabase.getInstance(applicationContext)
+        database = AppDatabase.getInstance(applicationContext)
     }
 }
