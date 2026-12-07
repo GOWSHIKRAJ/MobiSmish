@@ -19,10 +19,10 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-          cache: ' gradle'
+          cache: 'gradle'
 
       - name: Setup Android SDK
-        uses: actions/setup-android@v3
+        uses: android-actions/setup-android@v4
         with:
           api-level: 33
           platform-level: 33
