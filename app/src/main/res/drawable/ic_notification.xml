@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60">
+    <!-- A message bubble with a shield cut out of it and a check mark in the shield.
+         The cut-out shows the background, so one drawing also works as a one-colour icon. -->
+    <group android:translateX="-24" android:translateY="-24">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M28,34 Q28,26 36,26 H72 Q80,26 80,34 V64 Q80,72 72,72 H48 L36,82 V72 Q28,72 28,64 Z M54,34 L67,39 V49 C67,57 61.5,62.5 54,65 C46.5,62.5 41,57 41,49 V39 Z" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M48,49 L52.5,53.5 L60.5,45" />
+    </group>
+</vector>

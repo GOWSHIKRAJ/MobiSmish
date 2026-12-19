@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_title">MobiSmishను మీ SMS యాప్‌గా సెట్ చేయండి</string>
+    <string name="setup_body">Androidలో డిఫాల్ట్ SMS యాప్ మాత్రమే మెసేజ్‌లను అందుకొని సేవ్ చేయగలదు. MobiSmishకు ఇంటర్నెట్ అనుమతి లేదు, కాబట్టి మీ మెసేజ్‌లు ఈ ఫోన్‌లోనే ఉంటాయి.</string>
+    <string name="setup_button">డిఫాల్ట్ SMS యాప్‌గా సెట్ చేయండి</string>
+    <string name="setup_settings">ఏమీ జరగలేదా? డిఫాల్ట్ యాప్ సెట్టింగ్‌లు తెరవండి</string>
+
+    <string name="inbox_search">మెసేజ్‌లలో వెతకండి</string>
+    <string name="inbox_empty">ఇంకా మెసేజ్‌లు లేవు</string>
+    <string name="inbox_no_results">సరిపోయే సంభాషణలు లేవు</string>
+    <string name="inbox_you">మీరు: %1$s</string>
+    <string name="inbox_unread">చదవనిది</string>
+    <string name="new_message">కొత్త మెసేజ్</string>
+    <string name="back">వెనుకకు</string>
+    <string name="cancel">రద్దు చేయండి</string>
+    <string name="delete">తొలగించండి</string>
+    <string name="copy_text">టెక్స్ట్‌ను కాపీ చేయండి</string>
+    <string name="delete_conversation_title">ఈ సంభాషణను తొలగించాలా?</string>
+    <string name="delete_conversation_body">%1$sతో ఉన్న అన్ని SMS మెసేజ్‌లు ఈ ఫోన్ నుండి శాశ్వతంగా తొలగిపోతాయి.</string>
+    <string name="delete_message_body">ఈ మెసేజ్ ఈ ఫోన్ నుండి శాశ్వతంగా తొలగిపోతుంది.</string>
+
+    <string name="new_to">పేరు లేదా ఫోన్ నంబర్</string>
+    <string name="new_send_to">%1$sకు పంపండి</string>
+
+    <string name="chat_hint">మెసేజ్ రాయండి</string>
+    <string name="chat_send">పంపండి</string>
+    <string name="chat_no_reply">ఈ పంపినవారికి రిప్లై ఇవ్వలేరు</string>
+    <string name="chat_sending">పంపుతోంది…</string>
+    <string name="chat_failed">పంపలేదు. మళ్లీ ప్రయత్నించడానికి ట్యాప్ చేయండి.</string>
+    <string name="chat_counter">%1$d మిగిలాయి, %2$d SMS</string>
+    <string name="sim_label">SIM %1$d</string>
+    <string name="today">ఈరోజు</string>
+    <string name="yesterday">నిన్న</string>
+
+    <string name="channel_messages">మెసేజ్‌లు</string>
+    <string name="notify_reply">రిప్లై</string>
+    <string name="notify_mark_read">చదివినట్లు గుర్తించండి</string>
+    <string name="notify_me">మీరు</string>
+    <string name="notify_hidden">కొత్త మెసేజ్</string>
+    <string name="notify_mms_title">ఫోటో మెసేజ్ (MMS) వచ్చింది</string>
+    <string name="notify_mms_body">MobiSmish టెక్స్ట్ మెసేజ్‌లకు మాత్రమే పనిచేస్తుంది, కాబట్టి దీన్ని డౌన్‌లోడ్ చేయలేదు.</string>
+
+    <string name="save">సేవ్ చేయండి</string>
+    <string name="change">మార్చండి</string>
+    <string name="suspicious_title">అనుమానాస్పద మెసేజ్</string>
+    <string name="suspicious_advice">సరిచూసుకునే వరకు లింక్‌లు తెరవకండి, కోడ్‌లు చెప్పకండి, డబ్బు పంపకండి.</string>
+    <string name="scam_title">మోసపూరిత మెసేజ్</string>
+    <string name="why_flagged">ఈ హెచ్చరిక ఎందుకు?</string>
+    <string name="why_found">మెసేజ్‌లో ఉన్నది: “%1$s”</string>
+    <string name="why_advice">సందేహంగా ఉందా? బ్యాంక్ లేదా కంపెనీని దాని అధికారిక వెబ్‌సైట్‌లో లేదా మీ కార్డుపై ఉన్న నంబర్‌తోనే సంప్రదించండి. మెసేజ్‌లో ఉన్న నంబర్‌ను ఎప్పుడూ వాడకండి.</string>
+    <string name="call_helpline">సైబర్ నేరాల హెల్ప్‌లైన్ 1930కు కాల్ చేయండి</string>
+    <string name="mark_safe">ఈ మెసేజ్ సురక్షితమే</string>
+    <string name="evidence_sender">పంపినవారు</string>
+    <string name="evidence_link">లింక్</string>
+    <string name="evidence_wording">పదాలు</string>
+    <string name="evidence_model">AI మోడల్</string>
+
+    <string name="reason_personal_number">ఇది బ్యాంక్, కంపెనీ లేదా ప్రభుత్వ కార్యాలయం గురించి చెబుతోంది, కానీ సాధారణ మొబైల్ నంబర్ నుండి వచ్చింది.</string>
+    <string name="reason_foreign_number">ఇది మీ కాంటాక్ట్‌లలో లేని, భారతదేశం వెలుపలి నంబర్ నుండి వచ్చింది.</string>
+    <string name="reason_apk_link">ఈ లింక్ ఒక యాప్ ఫైల్‌ను (APK) డౌన్‌లోడ్ చేస్తుంది. ఇలా ఇన్‌స్టాల్ చేసిన యాప్‌లు మీ మెసేజ్‌లను, డబ్బును దొంగిలించగలవు.</string>
+    <string name="reason_lookalike_link">లింక్‌లో ప్రసిద్ధ పేరు ఉంది, కానీ అది మాకు తెలిసిన అధికారిక వెబ్‌సైట్ కాదు.</string>
+    <string name="reason_hidden_link">ఈ లింక్ నిజంగా ఎక్కడికి వెళ్తుందో దాచిపెడుతోంది.</string>
+    <string name="reason_risky_link">ఇలాంటి వెబ్ చిరునామాలను మోసాలలో తరచుగా వాడతారు.</string>
+    <string name="reason_short_link">లింక్‌ను కుదించారు, కాబట్టి అది ఎక్కడికి వెళ్తుందో తెలియదు.</string>
+    <string name="reason_chat_link">ఇది మిమ్మల్ని WhatsApp లేదా Telegram చాట్‌కు తీసుకెళ్లడానికి ప్రయత్నిస్తోంది.</string>
+    <string name="reason_unknown_link">మీ కాంటాక్ట్‌లలో లేని వ్యక్తి పంపిన లింక్ ఇందులో ఉంది.</string>
+    <string name="reason_secret">ఇది OTP, పిన్, పాస్‌వర్డ్ లేదా కార్డు వివరాలు అడుగుతోంది. నిజమైన బ్యాంకులు వీటిని ఎప్పుడూ అడగవు.</string>
+    <string name="reason_remote_app">వేరొకరు మీ ఫోన్‌ను నియంత్రించగల యాప్‌ను ఇన్‌స్టాల్ చేయమని ఇది అడుగుతోంది.</string>
+    <string name="reason_legal">ఇది పోలీసు, కోర్టు లేదా కస్టమ్స్ చర్య అని బెదిరిస్తోంది. అధికారులు SMS ద్వారా ఇలా చేయరు.</string>
+    <string name="reason_prize">మీరు బహుమతి లేదా లాటరీ గెలిచారని ఇది చెబుతోంది.</string>
+    <string name="reason_account">మీ ఖాతా, కార్డు లేదా సిమ్‌ను బ్లాక్ చేస్తామని ఇది బెదిరిస్తోంది.</string>
+    <string name="reason_utility">కరెంట్, గ్యాస్ లేదా నీటి కనెక్షన్ కట్ చేస్తామని ఇది బెదిరిస్తోంది.</string>
+    <string name="reason_job">రోజూ సులభంగా సంపాదించవచ్చని లేదా పార్ట్ టైమ్ ఉద్యోగమని ఇది ఆశ చూపుతోంది.</string>
+    <string name="reason_investment">ఎక్కువ లేదా ఖచ్చితమైన లాభాలు వస్తాయని ఇది హామీ ఇస్తోంది.</string>
+    <string name="reason_kyc">KYC, పాన్ లేదా ఆధార్ వివరాలను అప్‌డేట్ చేయమని ఇది అడుగుతోంది.</string>
+    <string name="reason_parcel">పార్శిల్‌తో సమస్య ఉందని ఇది చెబుతోంది.</string>
+    <string name="reason_refund">రీఫండ్, క్యాష్‌బ్యాక్ లేదా రివార్డ్ పాయింట్లు తీసుకోమని ఇది చెబుతోంది.</string>
+    <string name="reason_loan">తక్షణ లేదా ముందే ఆమోదించిన లోన్ ఇస్తామని ఇది చెబుతోంది.</string>
+    <string name="reason_urgency">వెంటనే స్పందించమని ఇది మిమ్మల్ని తొందరపెడుతోంది.</string>
+    <string name="reason_model">ఈ మెసేజ్ ఇప్పటికే తెలిసిన మోసాలలా ఉందని మీ ఫోన్‌లోని AI మోడల్ గుర్తించింది.</string>
+    <string name="reason_call">ఒక మొబైల్ నంబర్‌ను సంప్రదించమని ఇది అడుగుతోంది.</string>
+
+    <string name="quarantine_title">క్వారంటైన్</string>
+    <string name="quarantine_intro">మోసపూరిత మెసేజ్‌లను ఇన్‌బాక్స్‌లో కాకుండా ఇక్కడ ఉంచి, %1$d రోజుల తర్వాత తొలగిస్తాము.</string>
+    <string name="quarantine_empty">మోసపూరిత మెసేజ్‌లు లేవు</string>
+    <string name="quarantine_delete_title">ఈ మెసేజ్‌ను తొలగించాలా?</string>
+    <plurals name="quarantine_days_left">
+        <item quantity="one">%1$d రోజులో తొలగిపోతుంది</item>
+        <item quantity="other">%1$d రోజుల్లో తొలగిపోతుంది</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%1$d రోజు</item>
+        <item quantity="other">%1$d రోజులు</item>
+    </plurals>
+    <string name="keep_days_title">మోసపూరిత మెసేజ్‌లను ఉంచే కాలం</string>
+    <string name="keep_days_body">క్వారంటైన్‌లో ఇంతకంటే పాత మెసేజ్‌లు శాశ్వతంగా తొలగిపోతాయి.</string>
+    <string name="restore">తిరిగి తీసుకురండి</string>
+    <string name="restore_title">ఇన్‌బాక్స్‌కు తరలించాలా?</string>
+    <string name="restore_body">ఈ మెసేజ్ నిజమైనదని ఖచ్చితంగా తెలిస్తేనే తిరిగి తీసుకురండి.</string>
+    <string name="restore_done">ఇన్‌బాక్స్‌కు తరలించబడింది</string>
+    <string name="restore_failed">తిరిగి తీసుకురాలేకపోయాము. మెసేజ్ ఇంకా క్వారంటైన్‌లోనే ఉంది.</string>
+
+    <string name="channel_quarantine">ఆపిన మోసపూరిత మెసేజ్‌లు</string>
+    <string name="notify_suspicious">⚠ అనుమానాస్పదం: %1$s</string>
+    <plurals name="notify_quarantine">
+        <item quantity="one">%1$d మోసపూరిత మెసేజ్‌ను ఆపాము</item>
+        <item quantity="other">%1$d మోసపూరిత మెసేజ్‌లను ఆపాము</item>
+    </plurals>
+    <string name="notify_quarantine_body">క్వారంటైన్‌లో ఉంచాము. చూడటానికి ట్యాప్ చేయండి.</string>
+
+    <string name="more">మరిన్ని</string>
+    <string name="setup_check">ఒక మెసేజ్‌ను మాత్రమే తనిఖీ చేయండి</string>
+    <string name="check_title">మెసేజ్‌ను తనిఖీ చేయండి</string>
+    <string name="check_share_label">మోసమా అని తనిఖీ చేయండి</string>
+    <string name="check_hint">మెసేజ్‌ను ఇక్కడ పేస్ట్ చేయండి</string>
+    <string name="check_private">టెక్స్ట్‌ను ఈ ఫోన్‌లోనే తనిఖీ చేస్తాము. దీన్ని సేవ్ చేయము, ఎక్కడికీ పంపము.</string>
+    <string name="check_button">తనిఖీ చేయండి</string>
+    <string name="check_clear">చెరిపేయండి</string>
+    <string name="check_running">తనిఖీ చేస్తోంది…</string>
+    <string name="check_scam">ఇది మోసంలా కనిపిస్తోంది</string>
+    <string name="check_scam_advice">లింక్‌లు తెరవకండి, కోడ్‌లు చెప్పకండి, డబ్బు పంపకండి, రిప్లై ఇవ్వకండి.</string>
+    <string name="check_safe">మోసం సంకేతాలు కనబడలేదు</string>
+    <string name="check_safe_advice">దీని వల్ల మెసేజ్ నిజమైనదని నిరూపణ కాదు. డబ్బు, కోడ్‌లు లేదా వ్యక్తిగత వివరాలు అడిగితే, ముందుగా ఆ కంపెనీని సంప్రదించి నిర్ధారించుకోండి.</string>
+    <string name="check_rules_only">ఈసారి AI మోడల్ పనిచేయలేదు, కాబట్టి నియమాలు మాత్రమే ఈ టెక్స్ట్‌ను తనిఖీ చేశాయి.</string>
+
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="language_title">భాష</string>
+    <string name="language_phone">ఫోన్ భాష</string>
+    <string name="help_title">మోసంలో డబ్బు పోగొట్టుకున్నారా?</string>
+    <string name="help_body">జాతీయ సైబర్ నేరాల హెల్ప్‌లైన్ 1930కు వీలైనంత త్వరగా కాల్ చేయండి. త్వరగా ఫిర్యాదు చేస్తే చెల్లింపును ఆపే అవకాశం ఎక్కువ. cybercrime.gov.inలో కూడా ఫిర్యాదు చేయవచ్చు.</string>
+    <string name="limits_title">MobiSmish పొరపాటు చేయవచ్చు</string>
+    <string name="limits_body">ఇది ఒక మోసాన్ని గుర్తించకపోవచ్చు లేదా నిజమైన మెసేజ్‌కు హెచ్చరిక ఇవ్వవచ్చు. అప్పుడప్పుడు క్వారంటైన్‌ను చూడండి. OTP, పిన్ లేదా పాస్‌వర్డ్‌ను ఎవరికీ చెప్పకండి.</string>
+    <string name="privacy_title">మీ మెసేజ్‌లు ఈ ఫోన్‌లోనే ఉంటాయి</string>
+    <string name="privacy_body">MobiSmishకు ఇంటర్నెట్ అనుమతి లేదు. నియమాలు, ఒక చిన్న AI మోడల్ ఫోన్‌లోనే మెసేజ్‌లను తనిఖీ చేస్తాయి. అవి మాకు గానీ ఇతరులకు గానీ పంపబడవు.</string>
+    <string name="about_title">MobiSmish %1$s</string>
+
+    <!-- Version 1.1: scam number memory, send guard and check speed -->
+    <string name="reason_known_sender">ఈ పంపినవారు ఇంతకు ముందు మీకు మోసపు మెసేజ్ పంపారు, అందుకే వారి మెసేజ్‌లన్నీ క్వారంటైన్‌కు వెళ్తాయి.</string>
+    <string name="checked_in">ఈ ఫోన్‌లో ఇంటర్నెట్ లేకుండా %1$s సెకన్లలో తనిఖీ చేయబడింది.</string>
+    <string name="scam_sender_banner">ఈ పంపినవారు ఇంతకు ముందు మీకు మోసపు మెసేజ్ పంపారు. జవాబు ఇవ్వకండి, కోడ్‌లు షేర్ చేయకండి, డబ్బు పంపకండి.</string>
+    <string name="guard_title_secret">కోడ్ లేదా పాస్‌వర్డ్ పంపుతున్నారా?</string>
+    <string name="guard_body_secret">ఈ నంబర్ మీ కాంటాక్ట్‌లలో లేదు. బ్యాంకులు, పోలీసులు, కంపెనీలు SMS ద్వారా మీ OTP, PIN లేదా కార్డ్ వివరాలు ఎప్పుడూ అడగవు. మోసగాళ్లు మాత్రమే అడుగుతారు.</string>
+    <string name="guard_title_money">ఇది డబ్బు గురించా?</string>
+    <string name="guard_body_money">ఈ నంబర్ మీ కాంటాక్ట్‌లలో లేదు. మోసగాళ్లు పేమెంట్‌లు, బ్యాంక్ వివరాలు అడుగుతారు. డబ్బు పంపే ముందు, మీకు ఇప్పటికే తెలిసిన నంబర్‌కు ఆ వ్యక్తికి కాల్ చేయండి.</string>
+    <string name="guard_title_scammer">ఈ పంపినవారు ఇంతకు ముందు మిమ్మల్ని మోసం చేయాలని చూశారు</string>
+    <string name="guard_body_scammer">ఈ పంపినవారి ఒక మోసపు మెసేజ్‌ను MobiSmish క్వారంటైన్‌కు పంపింది. జవాబు ఇస్తే మీ నంబర్ వాడుకలో ఉందని వారికి తెలుస్తుంది.</string>
+    <string name="guard_dont_send">పంపవద్దు</string>
+    <string name="guard_send_anyway">అయినా పంపు</string>
+
+    <!-- Translate: hands the text to the Google Translate app; MobiSmish stays offline -->
+    <string name="translate">అనువదించు</string>
+    <string name="translate_title">ఈ మెసేజ్‌ను అనువదించాలా?</string>
+    <string name="translate_body">MobiSmish ఈ మెసేజ్‌ను Google Translate యాప్‌లో తెరుస్తుంది, అది ఇంటర్నెట్ వాడవచ్చు. MobiSmish స్వయంగా ఎప్పుడూ ఇంటర్నెట్ వాడదు. Google Translate ఇన్‌స్టాల్ చేయకపోతే, దాని Play Store పేజీ తెరుచుకుంటుంది.</string>
+
+    <!-- A risky quick reply from a notification is held back -->
+    <string name="notify_held_title">జవాబు పంపలేదు</string>
+    <string name="notify_held_body">ఇది మీ కాంటాక్ట్‌లలో లేని నంబర్‌కు కోడ్, పాస్‌వర్డ్ లేదా పేమెంట్ లాగా ఉంది. పంపే ముందు చాట్‌లో తనిఖీ చేయడానికి నొక్కండి.</string>
+</resources>

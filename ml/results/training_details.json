@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "epochs": 3,
+  "batch": 64,
+  "learning_rate": 3e-05,
+  "indian_weight": 4.0,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.32354675828091867,
+      "val_english": 0.977502190382272,
+      "val_indian": 0.9461987794907465
+    },
+    {
+      "epoch": 2,
+      "loss": 0.1498453889009172,
+      "val_english": 0.9813215295545619,
+      "val_indian": 0.949959838036408
+    },
+    {
+      "epoch": 3,
+      "loss": 0.1044001232206294,
+      "val_english": 0.9825804487786445,
+      "val_indian": 0.9722366416899262
+    }
+  ],
+  "baseline_C": 10,
+  "baseline_cutoff": 0.3158349748916247,
+  "e5_cutoff": 0.3094409108161926,
+  "mcnemar_real_english": {
+    "only_e5_right": 55,
+    "only_baseline_right": 48,
+    "p": 0.5546010666648732
+  },
+  "compressed_size_mb": 68.672891,
+  "compressed_agreement": 0.9948216340621404,
+  "ms_per_message_colab": 50.326039682790416,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "onnxruntime": "1.32.0"
+  }
+}

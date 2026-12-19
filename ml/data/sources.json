@@ -1,0 +1,18 @@
+{
+  "rasheq/scam-shield-sms": {
+    "revision": "596ea9aab799041e8629e77b22e43909c008bc36",
+    "licence": "CC BY 4.0",
+    "sha256": {
+      "train.csv": "d4e2600013d8d42539c31329484891d4c598fb4c5c2e648bfa7a7402d9240250",
+      "val.csv": "87aa542c8bc1f487788c75821c18c2ca13c5751c5906e2891772d0d1b45c4af9",
+      "test.csv": "6cd0f4c8720e75f48ca3abbccd03237d33d9490665838c4dc8b6b81aafabd903"
+    }
+  },
+  "Ridham115/indian-scam-sms-synthetic-audited": {
+    "revision": "45e92c38ba20e973ef3ff5d1893a0a710f622018",
+    "licence": "CC BY 4.0",
+    "sha256": {
+      "synthetic_audited.csv": "45bde5f156a1a42698bab209e32bcd41b3639013d772f644cc3208ed39fb61e2"
+    }
+  }
+}

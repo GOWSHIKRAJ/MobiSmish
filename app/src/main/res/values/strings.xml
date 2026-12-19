@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MobiSmish</string>
+
+    <string name="setup_title">Set MobiSmish as your SMS app</string>
+    <string name="setup_body">Android lets only the default SMS app receive and store messages. MobiSmish has no internet permission, so your messages stay on this phone.</string>
+    <string name="setup_button">Set as default SMS app</string>
+    <string name="setup_settings">Nothing happens? Open default app settings</string>
+
+    <string name="inbox_search">Search messages</string>
+    <string name="inbox_empty">No messages yet</string>
+    <string name="inbox_no_results">No matching conversations</string>
+    <string name="inbox_you">You: %1$s</string>
+    <string name="inbox_unread">Unread</string>
+    <string name="new_message">New message</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="copy_text">Copy text</string>
+    <string name="delete_conversation_title">Delete this conversation?</string>
+    <string name="delete_conversation_body">All SMS messages with %1$s will be permanently deleted from this phone.</string>
+    <string name="delete_message_body">This message will be permanently deleted from this phone.</string>
+
+    <string name="new_to">Name or phone number</string>
+    <string name="new_send_to">Send to %1$s</string>
+
+    <string name="chat_hint">Text message</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_no_reply">You can\'t reply to this sender</string>
+    <string name="chat_sending">Sending…</string>
+    <string name="chat_failed">Not sent. Tap to try again.</string>
+    <string name="chat_counter">%1$d left, %2$d SMS</string>
+    <string name="sim_label">SIM %1$d</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+
+    <string name="channel_messages">Messages</string>
+    <string name="notify_reply">Reply</string>
+    <string name="notify_mark_read">Mark as read</string>
+    <string name="notify_me">You</string>
+    <string name="notify_hidden">New message</string>
+    <string name="notify_mms_title">Picture message (MMS) received</string>
+    <string name="notify_mms_body">MobiSmish supports text messages only, so it was not downloaded.</string>
+
+    <string name="save">Save</string>
+    <string name="change">Change</string>
+    <string name="suspicious_title">Suspicious message</string>
+    <string name="suspicious_advice">Don\'t open links, share codes or send money until you have checked it.</string>
+    <string name="scam_title">Scam message</string>
+    <string name="why_flagged">Why was this flagged?</string>
+    <string name="why_found">Found: “%1$s”</string>
+    <string name="why_advice">Not sure? Contact the bank or company using the number on its official website or your card, never one from the message.</string>
+    <string name="call_helpline">Call cybercrime helpline 1930</string>
+    <string name="mark_safe">This message is safe</string>
+    <string name="evidence_sender">Sender</string>
+    <string name="evidence_link">Link</string>
+    <string name="evidence_wording">Wording</string>
+    <string name="evidence_model">AI model</string>
+
+    <string name="reason_personal_number">It talks about a bank, company or government office but came from an ordinary mobile number.</string>
+    <string name="reason_foreign_number">It came from a number outside India that is not in your contacts.</string>
+    <string name="reason_apk_link">The link downloads an app file (APK). Apps installed this way can steal your messages and money.</string>
+    <string name="reason_lookalike_link">The link uses a well-known name but does not go to an official website we recognise.</string>
+    <string name="reason_hidden_link">The link hides where it really goes.</string>
+    <string name="reason_risky_link">The link uses a type of web address that is common in scams.</string>
+    <string name="reason_short_link">The link is shortened, so you can\'t see where it goes.</string>
+    <string name="reason_chat_link">It tries to move you to a WhatsApp or Telegram chat.</string>
+    <string name="reason_unknown_link">It contains a link from someone who is not in your contacts.</string>
+    <string name="reason_secret">It asks for an OTP, PIN, password or card details. Real banks never ask for these.</string>
+    <string name="reason_remote_app">It asks you to install an app that could let someone control your phone.</string>
+    <string name="reason_legal">It threatens you with police, court or customs action. Officials do not do this by SMS.</string>
+    <string name="reason_prize">It says you have won a prize or lottery.</string>
+    <string name="reason_account">It threatens to block or close your account, card or SIM.</string>
+    <string name="reason_utility">It threatens to cut off your electricity, gas or water.</string>
+    <string name="reason_job">It offers easy daily earnings or a part-time job.</string>
+    <string name="reason_investment">It promises high or guaranteed profits.</string>
+    <string name="reason_kyc">It asks you to update KYC, PAN or Aadhaar details.</string>
+    <string name="reason_parcel">It says there is a problem with a parcel.</string>
+    <string name="reason_refund">It offers a refund, cashback or reward points to claim.</string>
+    <string name="reason_loan">It offers a quick or pre-approved loan.</string>
+    <string name="reason_urgency">It rushes you to act quickly.</string>
+    <string name="reason_model">The AI model on your phone found this message similar to known scams.</string>
+    <string name="reason_call">It asks you to contact a mobile number.</string>
+
+    <string name="quarantine_title">Quarantine</string>
+    <string name="quarantine_intro">Scam messages are kept here, away from your inbox, and deleted after %1$d days.</string>
+    <string name="quarantine_empty">No scam messages</string>
+    <string name="quarantine_delete_title">Delete this message?</string>
+    <plurals name="quarantine_days_left">
+        <item quantity="one">Deleted within %1$d day</item>
+        <item quantity="other">Deleted within %1$d days</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="keep_days_title">Keep scam messages for</string>
+    <string name="keep_days_body">Older messages in quarantine are permanently deleted.</string>
+    <string name="restore">Restore</string>
+    <string name="restore_title">Move to inbox?</string>
+    <string name="restore_body">Only restore this message if you are sure it is genuine.</string>
+    <string name="restore_done">Moved to inbox</string>
+    <string name="restore_failed">Could not restore. The message is still in quarantine.</string>
+
+    <string name="channel_quarantine">Blocked scam messages</string>
+    <string name="notify_suspicious">⚠ Suspicious: %1$s</string>
+    <plurals name="notify_quarantine">
+        <item quantity="one">%1$d scam message blocked</item>
+        <item quantity="other">%1$d scam messages blocked</item>
+    </plurals>
+    <string name="notify_quarantine_body">Moved to quarantine. Tap to review.</string>
+
+    <string name="more">More</string>
+    <string name="setup_check">Only check a message</string>
+    <string name="check_title">Check a message</string>
+    <string name="check_share_label">Check for scams</string>
+    <string name="check_hint">Paste a message here</string>
+    <string name="check_private">The text is checked on this phone. It is not saved or sent anywhere.</string>
+    <string name="check_button">Check</string>
+    <string name="check_clear">Clear</string>
+    <string name="check_running">Checking…</string>
+    <string name="check_scam">This looks like a scam</string>
+    <string name="check_scam_advice">Don\'t open links, share codes or send money. Don\'t reply.</string>
+    <string name="check_safe">No scam signs found</string>
+    <string name="check_safe_advice">This does not prove that the message is genuine. If it asks for money, codes or personal details, check with the company first.</string>
+    <string name="check_rules_only">The AI model could not run this time, so only the rules checked this text.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="language_title">Language</string>
+    <string name="language_phone">Same as phone</string>
+    <string name="help_title">Lost money to a scam?</string>
+    <string name="help_body">Call 1930, the national cybercrime helpline, as soon as you can. Quick reporting gives the best chance of stopping the payment. You can also report it at cybercrime.gov.in.</string>
+    <string name="limits_title">MobiSmish can make mistakes</string>
+    <string name="limits_body">It may miss a scam or flag a genuine message. Look in quarantine now and then, and never share an OTP, PIN or password with anyone.</string>
+    <string name="privacy_title">Your messages stay on this phone</string>
+    <string name="privacy_body">MobiSmish has no internet permission. Messages are checked on the phone by rules and a small AI model, and are not sent to us or anyone else.</string>
+    <string name="about_title">MobiSmish %1$s</string>
+    <string name="about_credits" translatable="false">AI model: fine-tuned from cidcodes/indic-e5-small (MIT).\nTraining data: Scam Shield SMS by rasheq and Indian Scam SMS by Ridham115 (both CC BY 4.0, cleaned and combined), and examples written for this project.\nBuilt with ONNX Runtime (MIT), Android Jetpack and Kotlin (Apache 2.0).</string>
+
+    <!-- Version 1.1: scam number memory, send guard and check speed -->
+    <string name="reason_known_sender">This sender sent you a scam before, so all their messages go to quarantine.</string>
+    <string name="checked_in">Checked on this phone in %1$s seconds, without internet.</string>
+    <string name="scam_sender_banner">This sender sent you a scam before. Don\'t reply, share codes or send money.</string>
+    <string name="guard_title_secret">Sending a code or password?</string>
+    <string name="guard_body_secret">This number is not in your contacts. Banks, police and companies never ask for your OTP, PIN or card details by SMS. Only scammers do.</string>
+    <string name="guard_title_money">Is this about money?</string>
+    <string name="guard_body_money">This number is not in your contacts. Scammers ask for payments and bank details. Before you pay, call the person on a number you already know.</string>
+    <string name="guard_title_scammer">This sender scammed you before</string>
+    <string name="guard_body_scammer">MobiSmish moved a scam from this sender to quarantine. Replying tells them your number is active.</string>
+    <string name="guard_dont_send">Don\'t send</string>
+    <string name="guard_send_anyway">Send anyway</string>
+
+    <!-- Translate: hands the text to the Google Translate app; MobiSmish stays offline -->
+    <string name="translate">Translate</string>
+    <string name="translate_title">Translate this message?</string>
+    <string name="translate_body">MobiSmish will open the message in the Google Translate app, which may use the internet. MobiSmish itself never uses the internet. If Google Translate is not installed, its Play Store page opens.</string>
+
+    <!-- A risky quick reply from a notification is held back -->
+    <string name="notify_held_title">Reply not sent</string>
+    <string name="notify_held_body">It looks like a code, password or payment for a number that is not in your contacts. Tap to check it in the chat before sending.</string>
+</resources>

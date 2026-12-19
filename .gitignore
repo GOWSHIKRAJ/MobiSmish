@@ -1,0 +1,31 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.iml
+*.jks
+*.keystore
+__pycache__/
+ml/data/scam_shield/
+ml/data/indian_scam_sms/
+ml/data/built/
+# Real messages are private: only the README in this folder is shared.
+ml/data/real/*
+!ml/data/real/README.md
+ml/mobismish_data.zip
+ml/output/
+app/src/main/assets/model/mobismish.onnx
+release/
+
+# Never share these
+*.apk
+*.aab
+*.log
+.env
+keystore.properties
+signing.properties
+google-services.json
+captures/
+.DS_Store
+Thumbs.db

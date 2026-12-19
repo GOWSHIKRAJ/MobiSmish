@@ -1,0 +1,133 @@
+part,system,action,group,messages,scams,caught,genuine,wrongly_flagged,precision,recall,f1
+val,Rules,Warning or quarantine,All Indian languages,180,89,36,91,0,1.000,0.404,0.576
+val,Rules,Warning or quarantine,english_real,1558,949,151,609,3,0.981,0.159,0.274
+val,Rules,Warning or quarantine,bn-rom synthetic,13,7,3,6,0,1.000,0.429,0.600
+val,Rules,Warning or quarantine,en-IN synthetic,26,12,5,14,0,1.000,0.417,0.588
+val,Rules,Warning or quarantine,hi synthetic,24,13,5,11,0,1.000,0.385,0.556
+val,Rules,Warning or quarantine,hi-rom synthetic,65,33,11,32,0,1.000,0.333,0.500
+val,Rules,Warning or quarantine,mr-rom synthetic,12,6,3,6,0,1.000,0.500,0.667
+val,Rules,Warning or quarantine,ta-rom synthetic,13,7,3,6,0,1.000,0.429,0.600
+val,Rules,Warning or quarantine,te-rom synthetic,12,6,2,6,0,1.000,0.333,0.500
+val,Rules,Warning or quarantine,ta synthetic,7,3,2,4,0,1.000,0.667,0.800
+val,Rules,Warning or quarantine,te synthetic,8,2,2,6,0,1.000,1.000,1.000
+val,Rules,Quarantine,All Indian languages,180,89,0,91,0,0.000,0.000,0.000
+val,Rules,Quarantine,english_real,1558,949,0,609,0,0.000,0.000,0.000
+val,Rules,Quarantine,bn-rom synthetic,13,7,0,6,0,0.000,0.000,0.000
+val,Rules,Quarantine,en-IN synthetic,26,12,0,14,0,0.000,0.000,0.000
+val,Rules,Quarantine,hi synthetic,24,13,0,11,0,0.000,0.000,0.000
+val,Rules,Quarantine,hi-rom synthetic,65,33,0,32,0,0.000,0.000,0.000
+val,Rules,Quarantine,mr-rom synthetic,12,6,0,6,0,0.000,0.000,0.000
+val,Rules,Quarantine,ta-rom synthetic,13,7,0,6,0,0.000,0.000,0.000
+val,Rules,Quarantine,te-rom synthetic,12,6,0,6,0,0.000,0.000,0.000
+val,Rules,Quarantine,ta synthetic,7,3,0,4,0,0.000,0.000,0.000
+val,Rules,Quarantine,te synthetic,8,2,0,6,0,0.000,0.000,0.000
+val,AI model,Warning or quarantine,All Indian languages,180,89,71,91,1,0.986,0.798,0.882
+val,AI model,Warning or quarantine,english_real,1558,949,755,609,21,0.973,0.796,0.875
+val,AI model,Warning or quarantine,bn-rom synthetic,13,7,6,6,0,1.000,0.857,0.923
+val,AI model,Warning or quarantine,en-IN synthetic,26,12,9,14,0,1.000,0.750,0.857
+val,AI model,Warning or quarantine,hi synthetic,24,13,9,11,0,1.000,0.692,0.818
+val,AI model,Warning or quarantine,hi-rom synthetic,65,33,28,32,1,0.966,0.848,0.903
+val,AI model,Warning or quarantine,mr-rom synthetic,12,6,5,6,0,1.000,0.833,0.909
+val,AI model,Warning or quarantine,ta-rom synthetic,13,7,5,6,0,1.000,0.714,0.833
+val,AI model,Warning or quarantine,te-rom synthetic,12,6,5,6,0,1.000,0.833,0.909
+val,AI model,Warning or quarantine,ta synthetic,7,3,2,4,0,1.000,0.667,0.800
+val,AI model,Warning or quarantine,te synthetic,8,2,2,6,0,1.000,1.000,1.000
+val,AI model,Quarantine,All Indian languages,180,89,37,91,0,1.000,0.416,0.587
+val,AI model,Quarantine,english_real,1558,949,502,609,4,0.992,0.529,0.690
+val,AI model,Quarantine,bn-rom synthetic,13,7,5,6,0,1.000,0.714,0.833
+val,AI model,Quarantine,en-IN synthetic,26,12,4,14,0,1.000,0.333,0.500
+val,AI model,Quarantine,hi synthetic,24,13,3,11,0,1.000,0.231,0.375
+val,AI model,Quarantine,hi-rom synthetic,65,33,15,32,0,1.000,0.455,0.625
+val,AI model,Quarantine,mr-rom synthetic,12,6,3,6,0,1.000,0.500,0.667
+val,AI model,Quarantine,ta-rom synthetic,13,7,3,6,0,1.000,0.429,0.600
+val,AI model,Quarantine,te-rom synthetic,12,6,2,6,0,1.000,0.333,0.500
+val,AI model,Quarantine,ta synthetic,7,3,1,4,0,1.000,0.333,0.500
+val,AI model,Quarantine,te synthetic,8,2,1,6,0,1.000,0.500,0.667
+val,Both,Warning or quarantine,All Indian languages,180,89,80,91,1,0.988,0.899,0.941
+val,Both,Warning or quarantine,english_real,1558,949,764,609,22,0.972,0.805,0.881
+val,Both,Warning or quarantine,bn-rom synthetic,13,7,6,6,0,1.000,0.857,0.923
+val,Both,Warning or quarantine,en-IN synthetic,26,12,12,14,0,1.000,1.000,1.000
+val,Both,Warning or quarantine,hi synthetic,24,13,11,11,0,1.000,0.846,0.917
+val,Both,Warning or quarantine,hi-rom synthetic,65,33,29,32,1,0.967,0.879,0.921
+val,Both,Warning or quarantine,mr-rom synthetic,12,6,6,6,0,1.000,1.000,1.000
+val,Both,Warning or quarantine,ta-rom synthetic,13,7,6,6,0,1.000,0.857,0.923
+val,Both,Warning or quarantine,te-rom synthetic,12,6,5,6,0,1.000,0.833,0.909
+val,Both,Warning or quarantine,ta synthetic,7,3,3,4,0,1.000,1.000,1.000
+val,Both,Warning or quarantine,te synthetic,8,2,2,6,0,1.000,1.000,1.000
+val,Both,Quarantine,All Indian languages,180,89,50,91,0,1.000,0.562,0.719
+val,Both,Quarantine,english_real,1558,949,523,609,4,0.992,0.551,0.709
+val,Both,Quarantine,bn-rom synthetic,13,7,5,6,0,1.000,0.714,0.833
+val,Both,Quarantine,en-IN synthetic,26,12,6,14,0,1.000,0.500,0.667
+val,Both,Quarantine,hi synthetic,24,13,5,11,0,1.000,0.385,0.556
+val,Both,Quarantine,hi-rom synthetic,65,33,20,32,0,1.000,0.606,0.755
+val,Both,Quarantine,mr-rom synthetic,12,6,3,6,0,1.000,0.500,0.667
+val,Both,Quarantine,ta-rom synthetic,13,7,4,6,0,1.000,0.571,0.727
+val,Both,Quarantine,te-rom synthetic,12,6,4,6,0,1.000,0.667,0.800
+val,Both,Quarantine,ta synthetic,7,3,1,4,0,1.000,0.333,0.500
+val,Both,Quarantine,te synthetic,8,2,2,6,0,1.000,1.000,1.000
+test,Rules,Warning or quarantine,All Indian languages,401,198,90,203,10,0.900,0.455,0.604
+test,Rules,Warning or quarantine,english_real,1558,948,137,610,6,0.958,0.145,0.251
+test,Rules,Warning or quarantine,bn-rom synthetic,26,13,8,13,2,0.800,0.615,0.696
+test,Rules,Warning or quarantine,en-IN synthetic,52,25,10,27,0,1.000,0.400,0.571
+test,Rules,Warning or quarantine,hi synthetic,56,28,13,28,0,1.000,0.464,0.634
+test,Rules,Warning or quarantine,hi-rom synthetic,126,64,29,62,2,0.935,0.453,0.611
+test,Rules,Warning or quarantine,mr-rom synthetic,25,13,3,12,1,0.750,0.231,0.353
+test,Rules,Warning or quarantine,ta-rom synthetic,24,12,9,12,3,0.750,0.750,0.750
+test,Rules,Warning or quarantine,te-rom synthetic,24,12,4,12,0,1.000,0.333,0.500
+test,Rules,Warning or quarantine,ta synthetic,29,13,6,16,1,0.857,0.462,0.600
+test,Rules,Warning or quarantine,te synthetic,39,18,8,21,1,0.889,0.444,0.593
+test,Rules,Quarantine,All Indian languages,401,198,0,203,0,0.000,0.000,0.000
+test,Rules,Quarantine,english_real,1558,948,0,610,0,0.000,0.000,0.000
+test,Rules,Quarantine,bn-rom synthetic,26,13,0,13,0,0.000,0.000,0.000
+test,Rules,Quarantine,en-IN synthetic,52,25,0,27,0,0.000,0.000,0.000
+test,Rules,Quarantine,hi synthetic,56,28,0,28,0,0.000,0.000,0.000
+test,Rules,Quarantine,hi-rom synthetic,126,64,0,62,0,0.000,0.000,0.000
+test,Rules,Quarantine,mr-rom synthetic,25,13,0,12,0,0.000,0.000,0.000
+test,Rules,Quarantine,ta-rom synthetic,24,12,0,12,0,0.000,0.000,0.000
+test,Rules,Quarantine,te-rom synthetic,24,12,0,12,0,0.000,0.000,0.000
+test,Rules,Quarantine,ta synthetic,29,13,0,16,0,0.000,0.000,0.000
+test,Rules,Quarantine,te synthetic,39,18,0,21,0,0.000,0.000,0.000
+test,AI model,Warning or quarantine,All Indian languages,401,198,168,203,7,0.960,0.848,0.901
+test,AI model,Warning or quarantine,english_real,1558,948,773,610,14,0.982,0.815,0.891
+test,AI model,Warning or quarantine,bn-rom synthetic,26,13,12,13,0,1.000,0.923,0.960
+test,AI model,Warning or quarantine,en-IN synthetic,52,25,24,27,2,0.923,0.960,0.941
+test,AI model,Warning or quarantine,hi synthetic,56,28,25,28,0,1.000,0.893,0.943
+test,AI model,Warning or quarantine,hi-rom synthetic,126,64,51,62,4,0.927,0.797,0.857
+test,AI model,Warning or quarantine,mr-rom synthetic,25,13,11,12,1,0.917,0.846,0.880
+test,AI model,Warning or quarantine,ta-rom synthetic,24,12,11,12,0,1.000,0.917,0.957
+test,AI model,Warning or quarantine,te-rom synthetic,24,12,10,12,0,1.000,0.833,0.909
+test,AI model,Warning or quarantine,ta synthetic,29,13,11,16,0,1.000,0.846,0.917
+test,AI model,Warning or quarantine,te synthetic,39,18,13,21,0,1.000,0.722,0.839
+test,AI model,Quarantine,All Indian languages,401,198,88,203,1,0.989,0.444,0.613
+test,AI model,Quarantine,english_real,1558,948,492,610,4,0.992,0.519,0.681
+test,AI model,Quarantine,bn-rom synthetic,26,13,6,13,0,1.000,0.462,0.632
+test,AI model,Quarantine,en-IN synthetic,52,25,15,27,0,1.000,0.600,0.750
+test,AI model,Quarantine,hi synthetic,56,28,15,28,0,1.000,0.536,0.698
+test,AI model,Quarantine,hi-rom synthetic,126,64,29,62,1,0.967,0.453,0.617
+test,AI model,Quarantine,mr-rom synthetic,25,13,6,12,0,1.000,0.462,0.632
+test,AI model,Quarantine,ta-rom synthetic,24,12,8,12,0,1.000,0.667,0.800
+test,AI model,Quarantine,te-rom synthetic,24,12,5,12,0,1.000,0.417,0.588
+test,AI model,Quarantine,ta synthetic,29,13,2,16,0,1.000,0.154,0.267
+test,AI model,Quarantine,te synthetic,39,18,2,21,0,1.000,0.111,0.200
+test,Both,Warning or quarantine,All Indian languages,401,198,182,203,17,0.915,0.919,0.917
+test,Both,Warning or quarantine,english_real,1558,948,776,610,20,0.975,0.819,0.890
+test,Both,Warning or quarantine,bn-rom synthetic,26,13,12,13,2,0.857,0.923,0.889
+test,Both,Warning or quarantine,en-IN synthetic,52,25,25,27,2,0.926,1.000,0.962
+test,Both,Warning or quarantine,hi synthetic,56,28,27,28,0,1.000,0.964,0.982
+test,Both,Warning or quarantine,hi-rom synthetic,126,64,56,62,6,0.903,0.875,0.889
+test,Both,Warning or quarantine,mr-rom synthetic,25,13,13,12,2,0.867,1.000,0.929
+test,Both,Warning or quarantine,ta-rom synthetic,24,12,12,12,3,0.800,1.000,0.889
+test,Both,Warning or quarantine,te-rom synthetic,24,12,11,12,0,1.000,0.917,0.957
+test,Both,Warning or quarantine,ta synthetic,29,13,12,16,1,0.923,0.923,0.923
+test,Both,Warning or quarantine,te synthetic,39,18,14,21,1,0.933,0.778,0.848
+test,Both,Quarantine,All Indian languages,401,198,124,203,1,0.992,0.626,0.768
+test,Both,Quarantine,english_real,1558,948,512,610,4,0.992,0.540,0.699
+test,Both,Quarantine,bn-rom synthetic,26,13,9,13,0,1.000,0.692,0.818
+test,Both,Quarantine,en-IN synthetic,52,25,18,27,0,1.000,0.720,0.837
+test,Both,Quarantine,hi synthetic,56,28,20,28,0,1.000,0.714,0.833
+test,Both,Quarantine,hi-rom synthetic,126,64,39,62,1,0.975,0.609,0.750
+test,Both,Quarantine,mr-rom synthetic,25,13,6,12,0,1.000,0.462,0.632
+test,Both,Quarantine,ta-rom synthetic,24,12,10,12,0,1.000,0.833,0.909
+test,Both,Quarantine,te-rom synthetic,24,12,7,12,0,1.000,0.583,0.737
+test,Both,Quarantine,ta synthetic,29,13,6,16,0,1.000,0.462,0.632
+test,Both,Quarantine,te synthetic,39,18,9,21,0,1.000,0.500,0.667

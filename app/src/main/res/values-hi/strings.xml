@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_title">MobiSmish को अपना SMS ऐप बनाएँ</string>
+    <string name="setup_body">Android में केवल डिफ़ॉल्ट SMS ऐप ही मैसेज पा सकता है और सहेज सकता है। MobiSmish के पास इंटरनेट की अनुमति नहीं है, इसलिए आपके मैसेज इसी फ़ोन में रहते हैं।</string>
+    <string name="setup_button">डिफ़ॉल्ट SMS ऐप बनाएँ</string>
+    <string name="setup_settings">कुछ नहीं हुआ? डिफ़ॉल्ट ऐप सेटिंग खोलें</string>
+
+    <string name="inbox_search">मैसेज खोजें</string>
+    <string name="inbox_empty">अभी कोई मैसेज नहीं है</string>
+    <string name="inbox_no_results">कोई बातचीत नहीं मिली</string>
+    <string name="inbox_you">आप: %1$s</string>
+    <string name="inbox_unread">नहीं पढ़ा गया</string>
+    <string name="new_message">नया मैसेज</string>
+    <string name="back">वापस</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएँ</string>
+    <string name="copy_text">टेक्स्ट कॉपी करें</string>
+    <string name="delete_conversation_title">यह बातचीत हटाएँ?</string>
+    <string name="delete_conversation_body">%1$s के साथ हुए सभी SMS इस फ़ोन से हमेशा के लिए हट जाएँगे।</string>
+    <string name="delete_message_body">यह मैसेज इस फ़ोन से हमेशा के लिए हट जाएगा।</string>
+
+    <string name="new_to">नाम या फ़ोन नंबर</string>
+    <string name="new_send_to">%1$s को भेजें</string>
+
+    <string name="chat_hint">मैसेज लिखें</string>
+    <string name="chat_send">भेजें</string>
+    <string name="chat_no_reply">इस भेजने वाले को जवाब नहीं दिया जा सकता</string>
+    <string name="chat_sending">भेजा जा रहा है…</string>
+    <string name="chat_failed">नहीं भेजा गया। फिर से कोशिश करने के लिए टैप करें।</string>
+    <string name="chat_counter">%1$d अक्षर बाकी, %2$d SMS</string>
+    <string name="sim_label">SIM %1$d</string>
+    <string name="today">आज</string>
+    <string name="yesterday">कल</string>
+
+    <string name="channel_messages">मैसेज</string>
+    <string name="notify_reply">जवाब दें</string>
+    <string name="notify_mark_read">पढ़ा हुआ करें</string>
+    <string name="notify_me">आप</string>
+    <string name="notify_hidden">नया मैसेज</string>
+    <string name="notify_mms_title">तस्वीर वाला मैसेज (MMS) आया है</string>
+    <string name="notify_mms_body">MobiSmish में केवल टेक्स्ट मैसेज चलते हैं, इसलिए इसे डाउनलोड नहीं किया गया।</string>
+
+    <string name="save">सहेजें</string>
+    <string name="change">बदलें</string>
+    <string name="suspicious_title">संदिग्ध मैसेज</string>
+    <string name="suspicious_advice">जाँच किए बिना लिंक न खोलें, कोड साझा न करें और पैसे न भेजें।</string>
+    <string name="scam_title">धोखाधड़ी वाला मैसेज</string>
+    <string name="why_flagged">यह चेतावनी क्यों दी गई?</string>
+    <string name="why_found">मैसेज में मिला: “%1$s”</string>
+    <string name="why_advice">पक्का नहीं है? बैंक या कंपनी से उसकी आधिकारिक वेबसाइट या अपने कार्ड पर दिए नंबर से ही संपर्क करें, मैसेज में दिए नंबर से कभी नहीं।</string>
+    <string name="call_helpline">साइबर अपराध हेल्पलाइन 1930 पर कॉल करें</string>
+    <string name="mark_safe">यह मैसेज सुरक्षित है</string>
+    <string name="evidence_sender">भेजने वाला</string>
+    <string name="evidence_link">लिंक</string>
+    <string name="evidence_wording">शब्द</string>
+    <string name="evidence_model">AI मॉडल</string>
+
+    <string name="reason_personal_number">इसमें बैंक, कंपनी या सरकारी दफ़्तर की बात है, लेकिन यह एक साधारण मोबाइल नंबर से आया है।</string>
+    <string name="reason_foreign_number">यह भारत के बाहर के ऐसे नंबर से आया है जो आपके संपर्कों में नहीं है।</string>
+    <string name="reason_apk_link">यह लिंक एक ऐप फ़ाइल (APK) डाउनलोड करता है। ऐसे इंस्टॉल किए गए ऐप आपके मैसेज और पैसे चुरा सकते हैं।</string>
+    <string name="reason_lookalike_link">लिंक में किसी जानी-मानी कंपनी का नाम है, लेकिन यह हमारी पहचानी हुई आधिकारिक वेबसाइट का नहीं है।</string>
+    <string name="reason_hidden_link">यह लिंक छिपाता है कि वह असल में कहाँ ले जाएगा।</string>
+    <string name="reason_risky_link">इस तरह के वेब पते धोखाधड़ी में अक्सर इस्तेमाल होते हैं।</string>
+    <string name="reason_short_link">लिंक छोटा किया गया है, इसलिए पता नहीं चलता कि वह कहाँ ले जाएगा।</string>
+    <string name="reason_chat_link">यह आपको WhatsApp या Telegram चैट पर ले जाने की कोशिश करता है।</string>
+    <string name="reason_unknown_link">इसमें ऐसे व्यक्ति का भेजा लिंक है जो आपके संपर्कों में नहीं है।</string>
+    <string name="reason_secret">यह OTP, पिन, पासवर्ड या कार्ड की जानकारी माँगता है। असली बैंक ये कभी नहीं माँगते।</string>
+    <string name="reason_remote_app">यह ऐसा ऐप इंस्टॉल करने को कहता है जिससे कोई और आपका फ़ोन चला सकता है।</string>
+    <string name="reason_legal">यह पुलिस, अदालत या कस्टम की कार्रवाई की धमकी देता है। अधिकारी SMS से ऐसा नहीं करते।</string>
+    <string name="reason_prize">यह कहता है कि आपने इनाम या लॉटरी जीती है।</string>
+    <string name="reason_account">यह आपका खाता, कार्ड या सिम बंद करने की धमकी देता है।</string>
+    <string name="reason_utility">यह बिजली, गैस या पानी काटने की धमकी देता है।</string>
+    <string name="reason_job">यह रोज़ आसान कमाई या पार्ट-टाइम नौकरी का लालच देता है।</string>
+    <string name="reason_investment">यह ज़्यादा या पक्के मुनाफ़े का वादा करता है।</string>
+    <string name="reason_kyc">यह KYC, पैन या आधार की जानकारी अपडेट करने को कहता है।</string>
+    <string name="reason_parcel">यह कहता है कि किसी पार्सल में दिक्कत है।</string>
+    <string name="reason_refund">यह रिफ़ंड, कैशबैक या रिवॉर्ड पॉइंट लेने को कहता है।</string>
+    <string name="reason_loan">यह तुरंत या पहले से मंज़ूर लोन का प्रस्ताव देता है।</string>
+    <string name="reason_urgency">यह आप पर जल्दी करने का दबाव डालता है।</string>
+    <string name="reason_model">फ़ोन के AI मॉडल को यह मैसेज जानी-पहचानी धोखाधड़ी जैसा लगा।</string>
+    <string name="reason_call">यह आपको एक मोबाइल नंबर पर संपर्क करने को कहता है।</string>
+
+    <string name="quarantine_title">क्वारंटीन</string>
+    <string name="quarantine_intro">धोखाधड़ी वाले मैसेज इनबॉक्स से अलग यहाँ रखे जाते हैं और %1$d दिन बाद हटा दिए जाते हैं।</string>
+    <string name="quarantine_empty">धोखाधड़ी वाला कोई मैसेज नहीं है</string>
+    <string name="quarantine_delete_title">यह मैसेज हटाएँ?</string>
+    <plurals name="quarantine_days_left">
+        <item quantity="one">%1$d दिन में हट जाएगा</item>
+        <item quantity="other">%1$d दिनों में हट जाएगा</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%1$d दिन</item>
+        <item quantity="other">%1$d दिन</item>
+    </plurals>
+    <string name="keep_days_title">धोखाधड़ी वाले मैसेज रखने का समय</string>
+    <string name="keep_days_body">क्वारंटीन के इससे पुराने मैसेज हमेशा के लिए हटा दिए जाते हैं।</string>
+    <string name="restore">वापस लाएँ</string>
+    <string name="restore_title">इनबॉक्स में ले जाएँ?</string>
+    <string name="restore_body">इसे तभी वापस लाएँ जब आपको पक्का पता हो कि मैसेज असली है।</string>
+    <string name="restore_done">इनबॉक्स में ले जाया गया</string>
+    <string name="restore_failed">वापस नहीं लाया जा सका। मैसेज अब भी क्वारंटीन में है।</string>
+
+    <string name="channel_quarantine">रोके गए धोखाधड़ी वाले मैसेज</string>
+    <string name="notify_suspicious">⚠ संदिग्ध: %1$s</string>
+    <plurals name="notify_quarantine">
+        <item quantity="one">धोखाधड़ी वाला %1$d मैसेज रोका गया</item>
+        <item quantity="other">धोखाधड़ी वाले %1$d मैसेज रोके गए</item>
+    </plurals>
+    <string name="notify_quarantine_body">क्वारंटीन में रखा गया। देखने के लिए टैप करें।</string>
+
+    <string name="more">और विकल्प</string>
+    <string name="setup_check">सिर्फ़ एक मैसेज जाँचें</string>
+    <string name="check_title">मैसेज जाँचें</string>
+    <string name="check_share_label">धोखाधड़ी की जाँच करें</string>
+    <string name="check_hint">मैसेज यहाँ पेस्ट करें</string>
+    <string name="check_private">टेक्स्ट की जाँच इसी फ़ोन पर होती है। इसे न सहेजा जाता है, न कहीं भेजा जाता है।</string>
+    <string name="check_button">जाँचें</string>
+    <string name="check_clear">मिटाएँ</string>
+    <string name="check_running">जाँच हो रही है…</string>
+    <string name="check_scam">यह धोखाधड़ी लगती है</string>
+    <string name="check_scam_advice">लिंक न खोलें, कोड साझा न करें, पैसे न भेजें और जवाब न दें।</string>
+    <string name="check_safe">धोखाधड़ी का कोई संकेत नहीं मिला</string>
+    <string name="check_safe_advice">इससे यह साबित नहीं होता कि मैसेज असली है। अगर इसमें पैसे, कोड या निजी जानकारी माँगी गई है, तो पहले कंपनी से पूछ लें।</string>
+    <string name="check_rules_only">इस बार AI मॉडल नहीं चल सका, इसलिए जाँच केवल नियमों से हुई।</string>
+
+    <string name="settings_title">सेटिंग</string>
+    <string name="language_title">भाषा</string>
+    <string name="language_phone">फ़ोन की भाषा</string>
+    <string name="help_title">धोखाधड़ी में पैसे चले गए?</string>
+    <string name="help_body">राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 पर जल्द से जल्द कॉल करें। जल्दी शिकायत करने से भुगतान रुकने की संभावना सबसे ज़्यादा होती है। आप cybercrime.gov.in पर भी शिकायत कर सकते हैं।</string>
+    <string name="limits_title">MobiSmish से गलती हो सकती है</string>
+    <string name="limits_body">हो सकता है यह किसी धोखाधड़ी को न पकड़े या असली मैसेज पर चेतावनी दे दे। बीच-बीच में क्वारंटीन देखते रहें, और OTP, पिन या पासवर्ड कभी किसी को न बताएँ।</string>
+    <string name="privacy_title">आपके मैसेज इसी फ़ोन में रहते हैं</string>
+    <string name="privacy_body">MobiSmish के पास इंटरनेट की अनुमति नहीं है। मैसेज की जाँच फ़ोन पर ही नियमों और एक छोटे AI मॉडल से होती है। वे हमें या किसी और को नहीं भेजे जाते।</string>
+    <string name="about_title">MobiSmish %1$s</string>
+
+    <!-- Version 1.1: scam number memory, send guard and check speed -->
+    <string name="reason_known_sender">इस भेजने वाले ने पहले आपको धोखाधड़ी वाला मैसेज भेजा था, इसलिए इसके सभी मैसेज क्वारंटीन में जाते हैं।</string>
+    <string name="checked_in">इस फ़ोन पर बिना इंटरनेट के %1$s सेकंड में जाँचा गया।</string>
+    <string name="scam_sender_banner">इस भेजने वाले ने पहले आपको धोखाधड़ी वाला मैसेज भेजा था। जवाब न दें, कोड शेयर न करें और पैसे न भेजें।</string>
+    <string name="guard_title_secret">क्या आप कोड या पासवर्ड भेज रहे हैं?</string>
+    <string name="guard_body_secret">यह नंबर आपके संपर्कों में नहीं है। बैंक, पुलिस और कंपनियाँ SMS पर कभी आपका OTP, PIN या कार्ड की जानकारी नहीं माँगतीं। ऐसा सिर्फ़ ठग करते हैं।</string>
+    <string name="guard_title_money">क्या यह पैसों के बारे में है?</string>
+    <string name="guard_body_money">यह नंबर आपके संपर्कों में नहीं है। ठग पेमेंट और बैंक की जानकारी माँगते हैं। पैसे भेजने से पहले उस व्यक्ति को उस नंबर पर कॉल करें जो आपको पहले से पता है।</string>
+    <string name="guard_title_scammer">इस भेजने वाले ने पहले आपसे ठगी की कोशिश की थी</string>
+    <string name="guard_body_scammer">MobiSmish ने इस भेजने वाले का एक धोखाधड़ी वाला मैसेज क्वारंटीन में रखा है। जवाब देने से उन्हें पता चलता है कि आपका नंबर चालू है।</string>
+    <string name="guard_dont_send">न भेजें</string>
+    <string name="guard_send_anyway">फिर भी भेजें</string>
+
+    <!-- Translate: hands the text to the Google Translate app; MobiSmish stays offline -->
+    <string name="translate">अनुवाद करें</string>
+    <string name="translate_title">इस मैसेज का अनुवाद करें?</string>
+    <string name="translate_body">MobiSmish यह मैसेज Google Translate ऐप में खोलेगा, जो इंटरनेट इस्तेमाल कर सकता है। MobiSmish खुद कभी इंटरनेट इस्तेमाल नहीं करता। अगर Google Translate इंस्टॉल नहीं है, तो उसका Play Store पेज खुलेगा।</string>
+
+    <!-- A risky quick reply from a notification is held back -->
+    <string name="notify_held_title">जवाब नहीं भेजा गया</string>
+    <string name="notify_held_body">यह किसी ऐसे नंबर के लिए कोड, पासवर्ड या पेमेंट जैसा लगता है जो आपके संपर्कों में नहीं है। भेजने से पहले चैट में जाँचने के लिए टैप करें।</string>
+</resources>
