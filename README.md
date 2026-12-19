@@ -147,3 +147,9 @@ Samples: `scam_en`, `scam_hi`, `scam_ta`, `scam_te`, `scam_romanized`, `scam_job
   [Indian Scam SMS](https://huggingface.co/datasets/Ridham115/indian-scam-sms-synthetic-audited), both
   CC BY 4.0, cleaned and combined, plus examples written for this project
 - [ONNX Runtime](https://onnxruntime.ai) (MIT), Android Jetpack and Kotlin (Apache 2.0)
+
+## Licence
+
+MobiSmish is free software under the [GNU General Public License v3.0](LICENSE): you may use, study,
+share and change it, and shared changes must stay under the same licence. The data sets (CC BY 4.0) and
+the base model (MIT) keep their own licences, listed under Credits.
