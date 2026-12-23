@@ -3,6 +3,7 @@ package com.mobismish.app
 import android.Manifest
 import android.app.Activity
 import android.app.NotificationManager
+import android.content.ClipboardManager
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
@@ -26,6 +27,10 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.longClick
+import androidx.compose.ui.test.click
+import androidx.compose.ui.geometry.Offset
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -182,6 +187,79 @@ class AppTest {
         waitFor(text(R.string.guard_send_anyway))
         compose.onNodeWithText(text(R.string.guard_send_anyway)).performClick()
         compose.waitUntil(10_000) { "482913" in inboxTexts() }
+    }
+
+    @Test
+    fun `the operator's own reminders are trusted, fake Jio messages are not`() {
+        val expired = "Your plan has expired. Outgoing calls and data services on your Jio number will be " +
+            "stopped. Recharge immediately: https://www.jio.com/recharge"
+        assertEquals(Level.SAFE, deliver("JA-JIOINF-S", expired))
+        assertEquals(
+            Level.SAFE,
+            deliver("JX-JIOMRT-P", "Mega sale on JioMart! Up to 80% off today. Shop now https://www.jiomart.com/sale"),
+        )
+        assertEquals(
+            Level.SAFE,
+            deliver("AD-AIRTEL-S", "Your Airtel pack expires tomorrow. Recharge now with Rs 299. https://www.airtel.in/recharge"),
+        )
+        // The same worry from an ordinary number is a scam.
+        val fake = "Dear Customer, your Jio SIM KYC is pending. Your SIM will be blocked within 24 hours. " +
+            "Call customer care 9876543210 immediately"
+        assertEquals(Level.SCAM, deliver(stranger, fake))
+        // And a fake link still counts, even from the operator's sender ID.
+        assertEquals(Level.SCAM, deliver("JX-JIOSVC-S", "Your Jio SIM will be blocked today. Update KYC at http://jio-kyc.top/update"))
+    }
+
+    @Test
+    fun `a link shows where it goes, then can be copied or opened`() {
+        val link = "https://www.jio.com/dl/my_usage"
+        val body = "Recharge successful. View details at $link"
+        deliver("JT-JIOPAY-S", body)
+        openApp()
+        waitFor(body)
+        compose.onNodeWithText(body).performClick()
+        // A sender ID cannot get replies, so this text shows that the chat is open.
+        waitFor(text(R.string.chat_no_reply))
+        fun tapLink() {
+            // On the first word: a long press on the link itself is the link's own.
+            compose.onNodeWithText(body).performTouchInput { longClick(topLeft + Offset(20f, 20f)) }
+            waitFor(text(R.string.links_in_message))
+            compose.onNodeWithText(link).performClick()
+            waitFor(text(R.string.link_official))
+        }
+        tapLink()
+        compose.onNodeWithText("jio.com").assertExists()
+        picture("link_dialog")
+        compose.onNodeWithText(text(R.string.link_copy)).performClick()
+        compose.waitForIdle()
+        val clipboard = app.getSystemService(ClipboardManager::class.java)
+        assertEquals(link, clipboard.primaryClip!!.getItemAt(0).text.toString())
+        // Nothing opens until the user taps Open.
+        assertEquals(null, shadowOf(app).nextStartedActivity)
+
+        tapLink()
+        compose.onNodeWithText(text(R.string.link_open)).performClick()
+        val opened = shadowOf(app).nextStartedActivity
+        assertEquals(Intent.ACTION_VIEW, opened.action)
+        assertEquals(link, opened.dataString)
+    }
+
+    @Test
+    fun `a scam's link warns before opening`() {
+        deliver(stranger, scam)
+        openApp()
+        waitFor(text(R.string.inbox_empty))
+        compose.onNodeWithContentDescription(text(R.string.quarantine_title), useUnmergedTree = true)
+            .performClick()
+        waitFor(text(R.string.restore))
+        compose.onNodeWithText(scam).performTouchInput {
+            // The link is the last word of the message.
+            click(Offset(left + 40f, bottom - 10f))
+        }
+        waitFor(text(R.string.link_danger))
+        compose.onNodeWithText("sbi-kyc-update.xyz").assertExists()
+        compose.onNodeWithText(text(R.string.link_open_anyway)).assertExists()
+        picture("link_danger")
     }
 
     @Test

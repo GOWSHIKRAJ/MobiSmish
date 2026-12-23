@@ -80,4 +80,16 @@ class NewFeaturesTest {
         val marked = dangerRanges(body, reasons).map { body.substring(it) }
         assertEquals(listOf("account is BLOCKED", "http://sbi-kyc.xyz/login"), marked)
     }
+
+    @Test
+    fun `links are found where they are, without the full stop after them`() {
+        val text = "Pay at https://www.jio.com/pay. Or see bit.ly/ab1, then reply."
+        val spans = com.mobismish.app.detect.Links.spans(text)
+        assertEquals(listOf("https://www.jio.com/pay", "bit.ly/ab1"), spans.map { it.second })
+        spans.forEach { (range, link) -> assertEquals(link, text.substring(range)) }
+        assertEquals("https://bit.ly/ab1", com.mobismish.app.detect.Links.openable("bit.ly/ab1"))
+        assertEquals("https://www.jio.com/pay", com.mobismish.app.detect.Links.openable("https://www.jio.com/pay"))
+        // The real site, not what the start of the address pretends.
+        assertEquals("evil.top", com.mobismish.app.detect.Links.host("https://sbi.co.in@evil.top/login"))
+    }
 }

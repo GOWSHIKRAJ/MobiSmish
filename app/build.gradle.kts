@@ -1,7 +1,16 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
     id("com.google.devtools.ksp")
+}
+
+/** Release signing settings, kept outside the project folder. Empty until the key itself exists. */
+val releaseKey = Properties().apply {
+    val settings = rootProject.file("../MobiSmish-keys/keystore.properties")
+    if (settings.exists()) settings.inputStream().use { load(it) }
+    if (getProperty("storeFile")?.let { file(it).exists() } != true) clear()
 }
 
 android {
@@ -12,8 +21,8 @@ android {
         applicationId = "com.mobismish.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.1"
+        versionCode = 6
+        versionName = "1.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -31,6 +40,17 @@ android {
         }
     }
 
+    signingConfigs {
+        if (releaseKey.isNotEmpty()) {
+            create("release") {
+                storeFile = file(releaseKey.getProperty("storeFile"))
+                storePassword = releaseKey.getProperty("storePassword")
+                keyAlias = releaseKey.getProperty("keyAlias")
+                keyPassword = releaseKey.getProperty("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
@@ -38,9 +58,10 @@ android {
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro",
             )
-            // The debug key lets this APK update the test version without losing its data. A Play
-            // Store release would need its own key.
-            signingConfig = signingConfigs.getByName("debug")
+            // The real key lives outside the project (see releaseKey), so it can never reach git.
+            // Without it, for example on someone else's computer, the debug key is used instead.
+            signingConfig = if (releaseKey.isNotEmpty()) signingConfigs.getByName("release")
+            else signingConfigs.getByName("debug")
         }
     }
 

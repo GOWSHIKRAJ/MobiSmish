@@ -155,4 +155,17 @@
     <!-- A risky quick reply from a notification is held back -->
     <string name="notify_held_title">జవాబు పంపలేదు</string>
     <string name="notify_held_body">ఇది మీ కాంటాక్ట్‌లలో లేని నంబర్‌కు కోడ్, పాస్‌వర్డ్ లేదా పేమెంట్ లాగా ఉంది. పంపే ముందు చాట్‌లో తనిఖీ చేయడానికి నొక్కండి.</string>
+
+    <!-- Tapped links -->
+    <string name="link_title">ఈ లింక్ తెరవాలా?</string>
+    <string name="link_goes_to">ఈ లింక్ వెళ్లే చోటు:</string>
+    <string name="link_official">ఇది తెలిసిన అధికారిక సైట్.</string>
+    <string name="link_unknown">MobiSmish కి ఈ సైట్ తెలియదు. పంపినవారిని నమ్మితేనే తెరవండి.</string>
+    <string name="link_danger">జాగ్రత్త: ఈ లింక్ మోసం కావచ్చు. దీనిలో ఎప్పుడూ OTP, PIN, పాస్‌వర్డ్ లేదా కార్డ్ వివరాలు ఇవ్వవద్దు.</string>
+    <string name="link_open">తెరవండి</string>
+    <string name="link_open_anyway">అయినా తెరవండి</string>
+    <string name="link_copy">లింక్ కాపీ చేయండి</string>
+    <string name="link_copied">లింక్ కాపీ అయింది</string>
+    <string name="link_no_browser">ఈ లింక్ తెరవడానికి బ్రౌజర్ లేదు</string>
+    <string name="links_in_message">ఈ మెసేజ్‌లోని లింక్‌లు</string>
 </resources>

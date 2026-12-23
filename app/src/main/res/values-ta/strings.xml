@@ -155,4 +155,17 @@
     <!-- A risky quick reply from a notification is held back -->
     <string name="notify_held_title">பதில் அனுப்பப்படவில்லை</string>
     <string name="notify_held_body">உங்கள் தொடர்புகளில் இல்லாத ஒரு எண்ணுக்கான குறியீடு, கடவுச்சொல் அல்லது பணம் போலத் தெரிகிறது. அனுப்பும் முன் சாட்டில் சரிபார்க்கத் தட்டவும்.</string>
+
+    <!-- Tapped links -->
+    <string name="link_title">இந்த இணைப்பைத் திறக்கவா?</string>
+    <string name="link_goes_to">இந்த இணைப்பு செல்லும் இடம்:</string>
+    <string name="link_official">இது அறியப்பட்ட அதிகாரப்பூர்வ தளம்.</string>
+    <string name="link_unknown">MobiSmish இந்தத் தளத்தை அறியாது. அனுப்பியவரை நம்பினால் மட்டுமே திறக்கவும்.</string>
+    <string name="link_danger">கவனம்: இந்த இணைப்பு மோசடியாக இருக்கலாம். இதில் ஒருபோதும் OTP, PIN, கடவுச்சொல் அல்லது கார்டு விவரங்களை உள்ளிட வேண்டாம்.</string>
+    <string name="link_open">திற</string>
+    <string name="link_open_anyway">இருந்தாலும் திற</string>
+    <string name="link_copy">இணைப்பை நகலெடு</string>
+    <string name="link_copied">இணைப்பு நகலெடுக்கப்பட்டது</string>
+    <string name="link_no_browser">இந்த இணைப்பைத் திறக்க உலாவி இல்லை</string>
+    <string name="links_in_message">இந்தச் செய்தியில் உள்ள இணைப்புகள்</string>
 </resources>

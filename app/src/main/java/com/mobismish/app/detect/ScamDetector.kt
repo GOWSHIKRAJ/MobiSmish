@@ -17,6 +17,10 @@ class ScamDetector(private val model: ScamModel) {
 
     fun check(sender: String, body: String, senderIsContact: Boolean): Verdict {
         val rules = RuleEngine.check(sender, body, senderIsContact)
+        // The operator's own recharge and plan reminders ("your plan expired, service will stop")
+        // read like SIM-block scams to the AI. Its sender ID cannot be faked, so when the rules
+        // find nothing wrong, the AI is not asked. This also saves loading the model.
+        if (rules.level == Level.SAFE && RuleEngine.isOperatorSender(sender)) return rules
         val score = modelScore(body, SMS_TIME_LIMIT_SECONDS) ?: return rules
         val known = senderIsContact || RuleEngine.isRegisteredSender(sender)
         val stranger = !senderIsContact && RuleEngine.isPersonalNumber(sender)

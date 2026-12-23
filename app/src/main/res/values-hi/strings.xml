@@ -155,4 +155,17 @@
     <!-- A risky quick reply from a notification is held back -->
     <string name="notify_held_title">जवाब नहीं भेजा गया</string>
     <string name="notify_held_body">यह किसी ऐसे नंबर के लिए कोड, पासवर्ड या पेमेंट जैसा लगता है जो आपके संपर्कों में नहीं है। भेजने से पहले चैट में जाँचने के लिए टैप करें।</string>
+
+    <!-- Tapped links -->
+    <string name="link_title">यह लिंक खोलें?</string>
+    <string name="link_goes_to">यह लिंक यहाँ जाता है:</string>
+    <string name="link_official">यह एक जानी-पहचानी आधिकारिक साइट है।</string>
+    <string name="link_unknown">MobiSmish इस साइट को नहीं जानता। इसे तभी खोलें जब आपको भेजने वाले पर भरोसा हो।</string>
+    <string name="link_danger">सावधान: यह लिंक धोखाधड़ी हो सकता है। इस पर कभी OTP, PIN, पासवर्ड या कार्ड की जानकारी न डालें।</string>
+    <string name="link_open">खोलें</string>
+    <string name="link_open_anyway">फिर भी खोलें</string>
+    <string name="link_copy">लिंक कॉपी करें</string>
+    <string name="link_copied">लिंक कॉपी हो गया</string>
+    <string name="link_no_browser">यह लिंक खोलने के लिए कोई ब्राउज़र नहीं मिला</string>
+    <string name="links_in_message">इस मैसेज के लिंक</string>
 </resources>

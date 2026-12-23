@@ -208,8 +208,10 @@ private fun QuarantineCard(
                 )
             }
             val reasons = remember(message) { Verdict.decode(message.reasons) }
+            var link by remember { mutableStateOf<String?>(null) }
+            link?.let { LinkDialog(it, fromFlaggedMessage = true, onDismiss = { link = null }) }
             Text(
-                highlighted(message.body, reasons),
+                highlighted(message.body, reasons, onLink = { link = it }),
                 style = MaterialTheme.typography.bodyMedium,
                 modifier = Modifier.padding(vertical = 6.dp),
             )

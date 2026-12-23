@@ -180,4 +180,29 @@ class RuleEngineTest {
         "Your KYC is pending, account will be blocked today. Update at http://kyc-update.top/a",
         "You have won Rs 25,00,000 in KBC lucky draw. WhatsApp 9876543210 to claim",
     )
+
+    @Test
+    fun `the operators' own sites are not copies of their names`() {
+        listOf(
+            "https://www.jiocinema.com/sports", "https://www.jiomart.com/sale", "https://www.jiosaavn.com/new",
+            "https://www.jiohotstar.com", "https://www.ajio.com/sale", "https://www.airtelxstream.in/plans",
+            "https://tiny.jio.com/myjio",
+        ).forEach { assertEquals(it, null, Links.inspect(it)) }
+        expect(
+            Level.SAFE, "JM-JIOJCN",
+            "Watch the final LIVE and free tonight only on JioCinema. Click https://www.jiocinema.com/sports",
+            "Mega sale on JioMart! Up to 80% off on groceries today. Shop now https://www.jiomart.com/sale",
+        )
+        // A copy of the name is still caught.
+        assertEquals(Signal.LOOKALIKE_LINK, Links.inspect("http://jio-free-recharge.xyz"))
+        assertEquals(Signal.LOOKALIKE_LINK, Links.inspect("https://myjio-kyc.com/update"))
+    }
+
+    @Test
+    fun `operator sender IDs are recognised, look-alikes and numbers are not`() {
+        listOf("JT-JioPay", "JT-JIOPAY-S", "JA-JIOINF-S", "JM-JIOJCN", "AD-AIRTEL-S", "BP-BSNLIN-S")
+            .forEach { assertTrue(it, RuleEngine.isOperatorSender(it)) }
+        listOf("JioPay", "+919876543210", "AX-SBIINB-S", "JX-MYJIO-S", "JIO-INF-S")
+            .forEach { assertTrue(it, !RuleEngine.isOperatorSender(it)) }
+    }
 }

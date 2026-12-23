@@ -59,6 +59,7 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.mobismish.app.R
+import com.mobismish.app.detect.Links
 import com.mobismish.app.detect.OutgoingGuard
 import com.mobismish.app.sms.Message
 import com.mobismish.app.sms.MessageState
@@ -83,6 +84,8 @@ fun ChatScreen(onBack: () -> Unit, viewModel: ChatViewModel = viewModel()) {
     var explained by remember { mutableStateOf<Message?>(null) }
     var confirmDelete by remember { mutableStateOf(false) }
     var translating by remember { mutableStateOf<String?>(null) }
+    /** A tapped link, and whether its message was flagged. */
+    var openLink by remember { mutableStateOf<Pair<String, Boolean>?>(null) }
     /** A message held back by the send guard until the user decides. */
     var held by remember { mutableStateOf<String?>(null) }
     val listState = rememberLazyListState()
@@ -192,6 +195,7 @@ fun ChatScreen(onBack: () -> Unit, viewModel: ChatViewModel = viewModel()) {
                         },
                         onLongClick = { chosen = message },
                         onWhy = { explained = message },
+                        onLink = { openLink = it to message.warning.isNotEmpty() },
                     )
                 }
             }
@@ -204,8 +208,10 @@ fun ChatScreen(onBack: () -> Unit, viewModel: ChatViewModel = viewModel()) {
             onDismiss = { chosen = null },
             onDelete = { viewModel.delete(message) },
             onTranslate = { translating = message.body },
+            onLink = { openLink = it to message.warning.isNotEmpty() },
         )
     }
+    openLink?.let { (link, flagged) -> LinkDialog(link, flagged, onDismiss = { openLink = null }) }
     translating?.let { TranslateDialog(it, onDismiss = { translating = null }) }
     explained?.let { message ->
         WhySheet(
@@ -247,6 +253,7 @@ private fun MessageBubble(
     onClick: () -> Unit,
     onLongClick: () -> Unit,
     onWhy: () -> Unit,
+    onLink: (String) -> Unit,
 ) {
     val context = LocalContext.current
     val colors = MaterialTheme.colorScheme
@@ -267,9 +274,9 @@ private fun MessageBubble(
                 .clip(shape)
                 .combinedClickable(onClick = onClick, onLongClick = onLongClick),
         ) {
-            // Links are plain text on purpose: a scam link should not be one tap away.
+            // A tapped link first shows where it goes and whether it looks safe (LinkDialog).
             Text(
-                highlighted(message.body, message.warning),
+                highlighted(message.body, message.warning, onLink),
                 style = MaterialTheme.typography.bodyLarge,
                 modifier = Modifier.padding(horizontal = 14.dp, vertical = 9.dp),
             )
@@ -294,8 +301,10 @@ private fun MessageDialog(
     onDismiss: () -> Unit,
     onDelete: () -> Unit,
     onTranslate: () -> Unit,
+    onLink: (String) -> Unit,
 ) {
     val clipboard = LocalClipboard.current
+    val links = remember(message.body) { Links.find(message.body) }
     val scope = rememberCoroutineScope()
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -307,7 +316,20 @@ private fun MessageDialog(
                 overflow = TextOverflow.Ellipsis,
             )
         },
-        text = { Text(stringResource(R.string.delete_message_body)) },
+        text = {
+            Column {
+                // Also reachable with TalkBack, and easier to hit than a link inside the text.
+                if (links.isNotEmpty()) {
+                    Text(stringResource(R.string.links_in_message), style = MaterialTheme.typography.labelLarge)
+                    links.forEach { link ->
+                        TextButton(onClick = { onDismiss(); onLink(link) }) {
+                            Text(link, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        }
+                    }
+                }
+                Text(stringResource(R.string.delete_message_body))
+            }
+        },
         confirmButton = {
             TextButton(onClick = { onDismiss(); onTranslate() }) {
                 Text(stringResource(R.string.translate))

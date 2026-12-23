@@ -6,6 +6,7 @@ local.properties
 *.iml
 *.jks
 *.keystore
+*.p12
 __pycache__/
 ml/data/scam_shield/
 ml/data/indian_scam_sms/

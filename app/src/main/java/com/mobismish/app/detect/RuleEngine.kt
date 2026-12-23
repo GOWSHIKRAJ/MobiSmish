@@ -26,6 +26,19 @@ object RuleEngine {
 
     fun isRegisteredSender(sender: String): Boolean = registeredSender.matches(sender.trim())
 
+    /**
+     * A sender ID of the user's mobile operator, such as "JT-JIOINF-S". Sender IDs are registered
+     * with TRAI, so only Jio, Airtel or BSNL can send from these.
+     */
+    fun isOperatorSender(sender: String): Boolean {
+        val id = sender.trim()
+        if (!registeredSender.matches(id)) return false
+        val name = id.split('-')[1].uppercase()
+        return operatorNames.any { name.startsWith(it) }
+    }
+
+    private val operatorNames = listOf("JIO", "AIRTEL", "BSNL")
+
     /** A full phone number, as people use. Businesses in India must use registered sender IDs. */
     fun isPersonalNumber(sender: String): Boolean =
         Addresses.cleanNumber(sender)?.let { number -> number.count(Char::isDigit) >= 10 } == true

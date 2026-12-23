@@ -31,7 +31,11 @@ object Links {
         "bankofbaroda.in", "unionbankofindia.co.in", "idfcfirstbank.com", "yesbank.in",
         "paytm.com", "paytm.me", "p-y.tm", "phonepe.com", "phon.pe", "google.com", "gpay.app",
         "amazon.in", "amazon.com", "amazon.jobs", "amzn.in", "amzn.to", "flipkart.com", "fkrt.it",
-        "irctc.co.in", "licindia.in", "jio.com", "airtel.in", "myvi.in", "netflix.com",
+        "irctc.co.in", "licindia.in", "netflix.com",
+        // Mobile operators and their own apps, whose names would otherwise look like copies.
+        "jio.com", "jiocinema.com", "jiohotstar.com", "jiosaavn.com", "jiomart.com", "jiotv.com",
+        "jiogames.com", "jiobp.com", "ajio.com", "hotstar.com", "airtel.in", "airtel.com",
+        "airtelxstream.in", "myvi.in", "bsnl.co.in",
         "whatsapp.com", "npci.org.in", "fedex.com", "dhl.com", "bluedart.com", "delhivery.com",
     )
 
@@ -56,9 +60,23 @@ object Links {
     private val ipAddress = Regex("\\d{1,3}(?:\\.\\d{1,3}){3}")
     private val secondLevel = setOf("co", "gov", "nic", "net", "org", "ac", "bank", "gen", "firm", "ind", "com")
 
-    fun find(text: String): List<String> =
-        link.findAll(text).map { it.value.trimEnd('.', ',', ')', ';', ':', '!', '?', '।') }
-            .distinct().toList()
+    fun find(text: String): List<String> = spans(text).map { it.second }.distinct()
+
+    /** Each link and where it is in the text, so the screen can make it tappable. */
+    fun spans(text: String): List<Pair<IntRange, String>> =
+        link.findAll(text).map { match ->
+            val value = match.value.trimEnd('.', ',', ')', ';', ':', '!', '?', '।')
+            match.range.first until match.range.first + value.length to value
+        }.toList()
+
+    /** The address a browser needs: "bit.ly/a" becomes "https://bit.ly/a". */
+    fun openable(link: String): String =
+        if (link.contains("://")) link else "https://$link"
+
+    /** The site the link really goes to, as shown to the user before opening it. */
+    fun host(link: String): String =
+        link.lowercase().substringAfter("://").substringBefore('/').substringBefore('?')
+            .substringBefore('#').substringAfterLast('@').substringBefore(':').removePrefix("www.")
 
     /** The worst problem with this link, or null if it goes to a known official site. */
     fun inspect(link: String): Signal? {

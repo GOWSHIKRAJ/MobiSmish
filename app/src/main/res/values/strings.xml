@@ -158,4 +158,17 @@
     <!-- A risky quick reply from a notification is held back -->
     <string name="notify_held_title">Reply not sent</string>
     <string name="notify_held_body">It looks like a code, password or payment for a number that is not in your contacts. Tap to check it in the chat before sending.</string>
+
+    <!-- Tapped links -->
+    <string name="link_title">Open this link?</string>
+    <string name="link_goes_to">This link goes to:</string>
+    <string name="link_official">This is a known official site.</string>
+    <string name="link_unknown">MobiSmish does not know this site. Open it only if you trust the sender.</string>
+    <string name="link_danger">Be careful: this link may be a scam. Never enter an OTP, PIN, password or card details on it.</string>
+    <string name="link_open">Open</string>
+    <string name="link_open_anyway">Open anyway</string>
+    <string name="link_copy">Copy link</string>
+    <string name="link_copied">Link copied</string>
+    <string name="link_no_browser">No browser found to open this link</string>
+    <string name="links_in_message">Links in this message</string>
 </resources>

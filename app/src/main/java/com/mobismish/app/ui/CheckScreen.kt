@@ -223,7 +223,9 @@ private fun CheckResult(result: TextCheck, text: String, millis: Long) {
         Text(stringResource(R.string.check_rules_only), style = MaterialTheme.typography.bodyMedium)
     }
     if (level != Level.SAFE) {
-        val marked = highlighted(text, result.verdict.reasons)
+        var link by remember { mutableStateOf<String?>(null) }
+        link?.let { LinkDialog(it, fromFlaggedMessage = true, onDismiss = { link = null }) }
+        val marked = highlighted(text, result.verdict.reasons, onLink = { link = it })
         if (marked.spanStyles.isNotEmpty()) {
             Surface(
                 color = MaterialTheme.colorScheme.surfaceVariant,

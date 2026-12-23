@@ -22,6 +22,17 @@ screens are available in English, Hindi, Tamil and Telugu.
 - Checks text shared, selected or pasted from WhatsApp and other apps
 - Has a button for the cybercrime helpline, 1930
 
+### New in version 1.2
+
+- **Links you can tap.** Tapping a link first shows where it really goes and whether it looks safe, then
+  lets you copy it or open it in your browser. Links in scams show a red warning and "Open anyway".
+  Long-pressing a message also lists its links.
+- **Fewer false alarms on operator messages.** Messages from Jio, Airtel and BSNL's own sender IDs
+  (such as `JT-JIOINF-S`) are no longer flagged by the AI when the rules find nothing wrong; their own
+  sites (JioCinema, JioMart, JioSaavn, Airtel Xstream and others) are known official sites. Fake "Jio"
+  messages from ordinary numbers are still caught.
+- Release APKs are signed with the project's own key.
+
 ### New in version 1.1
 
 What normal SMS apps don't do:

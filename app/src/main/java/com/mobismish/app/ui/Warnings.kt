@@ -35,7 +35,9 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -45,10 +47,14 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.LinkAnnotation
+import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import com.mobismish.app.R
 import com.mobismish.app.detect.Evidence
+import com.mobismish.app.detect.Links
 import com.mobismish.app.detect.OutgoingGuard
 import com.mobismish.app.detect.Reason
 import com.mobismish.app.detect.Signal
@@ -204,16 +210,35 @@ fun CheckSpeed(millis: Long) {
  * is visible without opening "Why was this flagged?".
  */
 @Composable
-fun highlighted(body: String, reasons: List<Reason>): AnnotatedString {
+fun highlighted(
+    body: String,
+    reasons: List<Reason>,
+    onLink: ((String) -> Unit)? = null,
+): AnnotatedString {
     val style = SpanStyle(
         background = MaterialTheme.colorScheme.errorContainer,
         color = MaterialTheme.colorScheme.onErrorContainer,
         fontWeight = FontWeight.Bold,
     )
-    return remember(body, reasons, style) {
+    // Underlined in the text's own colour, so links show in both incoming and sent bubbles.
+    val linkStyle = TextLinkStyles(
+        SpanStyle(textDecoration = TextDecoration.Underline, fontWeight = FontWeight.Medium),
+    )
+    val currentOnLink by rememberUpdatedState(onLink)
+    val tappable = onLink != null
+    return remember(body, reasons, style, linkStyle, tappable) {
         buildAnnotatedString {
             append(body)
             dangerRanges(body, reasons).forEach { addStyle(style, it.first, it.last + 1) }
+            // A tap only opens LinkDialog, which shows where the link goes before anything opens.
+            if (tappable) {
+                Links.spans(body).forEach { (range, link) ->
+                    val annotation = LinkAnnotation.Clickable(link, linkStyle) {
+                        currentOnLink?.invoke(link)
+                    }
+                    addLink(annotation, range.first, range.last + 1)
+                }
+            }
         }
     }
 }
@@ -328,7 +353,7 @@ private fun dialHelpline(context: Context) {
 }
 
 @StringRes
-private fun explanation(signal: Signal): Int = when (signal) {
+internal fun explanation(signal: Signal): Int = when (signal) {
     Signal.PERSONAL_NUMBER_AS_ORGANISATION -> R.string.reason_personal_number
     Signal.FOREIGN_NUMBER -> R.string.reason_foreign_number
     Signal.KNOWN_SCAM_SENDER -> R.string.reason_known_sender
